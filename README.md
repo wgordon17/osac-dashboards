@@ -8,6 +8,7 @@ https://wgordon17.github.io/osac-dashboards/.
 - **OSAC PR Dashboard:** `/pr-dashboard/`
 - **Storage WG PR Dashboard:** `/storage-pr-dashboard/`
 - **Connectivity & Fabric WG PR Dashboard:** `/connectivity-pr-dashboard/`
+- **Storage PR Kanban (pilot):** `/storage-pr-kanban/`
 
 ## Local verification
 
